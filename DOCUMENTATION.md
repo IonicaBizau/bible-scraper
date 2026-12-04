@@ -7,7 +7,6 @@ You can see below the API reference of this module.
 Retrieves verses from bible.com, provided by YouVersion. Initializes the `BibleScraper` instance.
 
 #### Params
-
 - **Number** `translationId`: - The translation id from bible.com.
 
 ### constructor
@@ -15,14 +14,12 @@ Retrieves verses from bible.com, provided by YouVersion. Initializes the `BibleS
 Constructor for the class.
 
 #### Params
-
 - **type** `translationId`: - the ID of the Bible translation.
 
 ### `url(reference)`
 Returns the Bible url reference from bible.com.
 
 #### Params
-
 - **String** `reference`: The Bible reference to get the url for.
 
 #### Return
@@ -32,7 +29,6 @@ Returns the Bible url reference from bible.com.
 Generates a bible reference based on the provided book, chapter, and verse range.
 
 #### Params
-
 - **Object** `params`: - The parameters object.
 - **string** `params.book`: - The name of the book.
 - **number** `params.chapter`: - The chapter number.
@@ -46,7 +42,6 @@ verse
 Fetches the verse.
 
 #### Params
-
 - **String** `ref`: The Bible.com verse reference.
 
 #### Return
@@ -56,7 +51,6 @@ chapter
 Fetches the chapter verses.
 
 #### Params
-
 - **String** `ref`: The Bible.com chapter reference.
 
 #### Return
